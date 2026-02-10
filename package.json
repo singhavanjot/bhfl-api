@@ -1,0 +1,28 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "REST API for BFHL Qualifier",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "bfhl"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "groq-sdk": "^0.37.0",
+    "openai": "^6.19.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
